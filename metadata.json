@@ -1,0 +1,8 @@
+{
+  "name": "IRIS Polyclinic Center",
+  "description": "Premium Dental, Dermatology & Cosmetic Care in Kuwait.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
